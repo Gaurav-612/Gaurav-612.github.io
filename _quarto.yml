@@ -27,5 +27,4 @@ jupyter:
 
 format:
   html:
-    theme: pulse
-    css: styles.css
+    theme: [pulse, styles.scss]

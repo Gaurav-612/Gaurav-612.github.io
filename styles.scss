@@ -1,0 +1,270 @@
+/*-- scss:defaults --*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+$primary: #593196;
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$line-height-base: 1.6;
+
+$card-radius: 10px;
+$muted: #6b7280;
+$subtle-bg: #f3f4f6;
+
+/*-- scss:rules --*/
+
+/* ---------- Homepage ---------- */
+
+.quarto-about-trestles .about-image {
+  width: 30%;
+  max-width: 500px;
+  min-width: 200px;
+  height: auto;
+}
+
+@media screen and (max-width: 768px) {
+  .quarto-about-trestles .about-image {
+    width: 50%;
+    max-width: 200px;
+  }
+}
+
+.columns {
+  display: flex;
+  margin-bottom: 1rem;
+}
+
+.column {
+  padding: 0 10px;
+}
+
+.column img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* ---------- Shared card grid (Projects + Side Missions) ---------- */
+
+.project-grid,
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.25rem;
+  margin: 1.25rem 0;
+}
+
+article.project-card,
+article.blog-card {
+  border: 1px solid $border-color;
+  border-radius: $card-radius;
+  background: $body-bg;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    border-color: rgba($primary, 0.35);
+  }
+
+  h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0 0 0.35rem;
+
+    a {
+      color: $body-color;
+      text-decoration: none;
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: $primary;
+      }
+    }
+  }
+
+  p {
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: $muted;
+    margin: 0;
+  }
+}
+
+article.project-card {
+  padding: 1.25rem;
+
+  p {
+    flex-grow: 1;
+    margin-bottom: 0.75rem;
+  }
+}
+
+.blog-content {
+  padding: 1rem 1.25rem 1.25rem;
+  flex-grow: 1;
+}
+
+article.blog-card time {
+  font-size: 0.85rem;
+  color: $muted;
+  margin-bottom: 0.6rem;
+  display: block;
+}
+
+.media-container {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  position: relative;
+  background-color: $subtle-bg;
+}
+
+.blog-media {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.video-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+
+  iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.project-type {
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: $primary;
+  background-color: rgba($primary, 0.1);
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.project-tags,
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.project-tags {
+  margin-bottom: 0.9rem;
+}
+
+.project-tag,
+.skill-tag {
+  background: $subtle-bg;
+  color: #374151;
+  font-size: 0.78rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.project-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+
+  a {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: $primary;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+/* ---------- Resume ---------- */
+
+.resume-section {
+  margin-bottom: 2.5rem;
+
+  h2 {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: $muted;
+    border-bottom: 1px solid $border-color;
+    padding-bottom: 0.4rem;
+    margin-bottom: 1.2rem;
+  }
+}
+
+.skill-group {
+  margin-bottom: 0.9rem;
+}
+
+.skill-group-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: $muted;
+  margin-bottom: 0.4rem;
+}
+
+.entry {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+  align-items: flex-start;
+}
+
+.entry-logo {
+  width: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-start;
+  padding-top: 2px;
+
+  img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+.entry-body {
+  flex: 1;
+  border-left: 2px solid rgba($primary, 0.25);
+  padding-left: 1rem;
+}
+
+.entry-company {
+  font-weight: 600;
+  font-size: 1rem;
+  margin: 0 0 0.1rem;
+}
+
+.entry-meta {
+  font-size: 0.85rem;
+  color: $muted;
+  margin: 0;
+}
+
+.resume-footer {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid $border-color;
+  text-align: center;
+}

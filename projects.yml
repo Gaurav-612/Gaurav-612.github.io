@@ -1,3 +1,10 @@
+- title: "Extending the Cognitive Layer of the NATO Mission Space Digital Twin"
+  description: "Co-authored NATO M&S Symposium paper (MSG-237) on foundation-mapped agent simulation for wargaming." 
+  type: "Research"
+  image: "path/to/nato_paper_image.jpg"
+  tags: ["Synthetic Populations", "Agent-Based Modeling", "LLMs", "Evaluation Design", "Survey Methodology"]
+  demo: "https://ray.yorksj.ac.uk/id/eprint/16661/"
+
 - title: "Reputation Has a Price"
   description: "Simulating public perception of any entity as a continuously discovered signal rather than a quarterly fielded survey"
   type: "Research"

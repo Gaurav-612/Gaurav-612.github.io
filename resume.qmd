@@ -5,93 +5,6 @@ format:
     page-layout: article
 ---
 
-<style>
-.resume-section {
-  margin-bottom: 2.5rem;
-}
-
-.resume-section h2 {
-  font-size: 1.1rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: #888;
-  border-bottom: 1px solid #e0e0e0;
-  padding-bottom: 0.4rem;
-  margin-bottom: 1.2rem;
-}
-
-.skill-group {
-  margin-bottom: 0.8rem;
-}
-
-.skill-group-label {
-  font-size: 0.78rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: #999;
-  margin-bottom: 0.4rem;
-}
-
-.skill-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-}
-
-.skill-tag {
-  background: #f3f4f6;
-  color: #374151;
-  font-size: 0.82rem;
-  padding: 0.2rem 0.65rem;
-  border-radius: 999px;
-  white-space: nowrap;
-}
-
-.entry {
-  display: flex;
-  gap: 1rem;
-  margin-bottom: 1.2rem;
-  align-items: flex-start;
-}
-
-.entry-logo {
-  width: 42px;
-  flex-shrink: 0;
-  display: flex;
-  align-items: flex-start;
-  padding-top: 2px;
-}
-
-.entry-logo img {
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
-.entry-body {
-  flex: 1;
-  border-left: 2px solid #e5e7eb;
-  padding-left: 1rem;
-}
-
-.entry-company {
-  font-weight: 600;
-  font-size: 1rem;
-  margin: 0 0 0.1rem;
-}
-
-.entry-meta {
-  font-size: 0.85rem;
-  color: #6b7280;
-  margin: 0;
-}
-
-.resume-footer {
-  margin-top: 2.5rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid #e0e0e0;
-}
-</style>
 
 <div class="resume-section">
 ## Skills
@@ -166,10 +79,18 @@ format:
 ## Experience
 
 <div class="entry">
+<div class="entry-logo"><img src="images/logos/burson.png" alt="Burson"></div>
+<div class="entry-body">
+<p class="entry-company">Burson</p>
+<p class="entry-meta">Senior Lead, Emerging Technology &nbsp;·&nbsp; Toronto, ON &nbsp;·&nbsp; August 2026 – Present</p>
+</div>
+</div>
+
+<div class="entry">
 <div class="entry-logo"><img src="images/logos/limbik2.png" alt="Limbik"></div>
 <div class="entry-body">
 <p class="entry-company">Limbik</p>
-<p class="entry-meta">Data Scientist &nbsp;·&nbsp; Kitchener, ON &nbsp;·&nbsp; June 2022 – Present</p>
+<p class="entry-meta">Data Scientist &nbsp;·&nbsp; Kitchener, ON &nbsp;·&nbsp; June 2022 – August 2026</p>
 </div>
 </div>
 
@@ -218,6 +139,6 @@ format:
 </div>
 </div>
 
-<div class="resume-footer" style="text-align: center;">
+<div class="resume-footer">
 <a href="files/Gaurav_Web_Resume.pdf" class="btn btn-primary" target="_blank">View Resume PDF</a>
 </div>

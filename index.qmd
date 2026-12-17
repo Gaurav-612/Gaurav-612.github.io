@@ -1,6 +1,6 @@
 ---
 title: "Gaurav Mudbhatkal"
-image: images/profile.png
+image: images/profile1.jpg
 about:
   template: trestles
   links:
@@ -15,7 +15,7 @@ about:
       href: https://www.linkedin.com/in/gmudbhat/
 ---
 
-Building AI systems at [Limbik](https://www.limbik.com/) to simulate human perception and response.
+Simulating human perception and response with AI to accelerate market research at [Burson](https://www.bursonglobal.com/).
 
 Aspiring AI Engineer with a focus on Agents & LLMOps, and a keen interest in Climate Tech.
 
